@@ -1,0 +1,1312 @@
+{
+  "name": "Bahamas",
+  "slug": "bahamas",
+  "iso2": "BS",
+  "accent": "#00ABC9",
+  "capital": "Nassau",
+  "officialName": "Commonwealth of The Bahamas",
+  "tagline": "Nassau files of the Davis cabinet, from National Insurance to the Family Island desks",
+  "population": "~400,000 (2025 estimate)",
+  "departmentsOnline": 21,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "A Ministry for Grand Bahama exists as its own desk",
+    "Family Island works and marine resources are named portfolios",
+    "The May 2026 cabinet list is the one on bahamas.gov.bs"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-wellness",
+    "ministry-of-education-science-and-technology",
+    "ministry-of-finance",
+    "attorney-general-and-ministry-of-legal-affairs",
+    "ministry-of-foreign-affairs",
+    "ministry-of-tourism"
+  ],
+  "nationalFocus": "Davis cabinet in Nassau: National Insurance, health and wellness, Family Island works, and the Grand Bahama ministry.",
+  "geo": {
+    "levels": [
+      "Island",
+      "Settlement",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "New Providence",
+        "districts": [
+          {
+            "name": "Nassau",
+            "areas": [
+              "Nassau",
+              "Fox Hill"
+            ]
+          },
+          {
+            "name": "Fox Hill",
+            "areas": [
+              "Fox Hill",
+              "Nassau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grand Bahama",
+        "districts": [
+          {
+            "name": "Freeport",
+            "areas": [
+              "Freeport",
+              "Eight Mile Rock"
+            ]
+          },
+          {
+            "name": "Eight Mile Rock",
+            "areas": [
+              "Eight Mile Rock",
+              "Freeport"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Abaco",
+        "districts": [
+          {
+            "name": "Marsh Harbour",
+            "areas": [
+              "Marsh Harbour",
+              "Cooper's Town"
+            ]
+          },
+          {
+            "name": "Cooper's Town",
+            "areas": [
+              "Cooper's Town",
+              "Marsh Harbour"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Andros",
+        "districts": [
+          {
+            "name": "Fresh Creek",
+            "areas": [
+              "Fresh Creek",
+              "Mangrove Cay"
+            ]
+          },
+          {
+            "name": "Mangrove Cay",
+            "areas": [
+              "Mangrove Cay",
+              "Fresh Creek"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eleuthera",
+        "districts": [
+          {
+            "name": "Governor's Harbour",
+            "areas": [
+              "Governor's Harbour",
+              "Rock Sound"
+            ]
+          },
+          {
+            "name": "Rock Sound",
+            "areas": [
+              "Rock Sound",
+              "Governor's Harbour"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Exuma",
+        "districts": [
+          {
+            "name": "George Town",
+            "areas": [
+              "George Town",
+              "Rolleville"
+            ]
+          },
+          {
+            "name": "Rolleville",
+            "areas": [
+              "Rolleville",
+              "George Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cat Island",
+        "districts": [
+          {
+            "name": "Arthur's Town",
+            "areas": [
+              "Arthur's Town",
+              "New Bight"
+            ]
+          },
+          {
+            "name": "New Bight",
+            "areas": [
+              "New Bight",
+              "Arthur's Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Long Island",
+        "districts": [
+          {
+            "name": "Clarence Town",
+            "areas": [
+              "Clarence Town",
+              "Deadman's Cay"
+            ]
+          },
+          {
+            "name": "Deadman's Cay",
+            "areas": [
+              "Deadman's Cay",
+              "Clarence Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "San Salvador",
+        "districts": [
+          {
+            "name": "Cockburn Town",
+            "areas": [
+              "Cockburn Town",
+              "United Estates"
+            ]
+          },
+          {
+            "name": "United Estates",
+            "areas": [
+              "United Estates",
+              "Cockburn Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inagua",
+        "districts": [
+          {
+            "name": "Matthew Town",
+            "areas": [
+              "Matthew Town",
+              "Northwest Point"
+            ]
+          },
+          {
+            "name": "Northwest Point",
+            "areas": [
+              "Northwest Point",
+              "Matthew Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bimini",
+        "districts": [
+          {
+            "name": "Alice Town",
+            "areas": [
+              "Alice Town",
+              "Bailey Town"
+            ]
+          },
+          {
+            "name": "Bailey Town",
+            "areas": [
+              "Bailey Town",
+              "Alice Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Acklins",
+        "districts": [
+          {
+            "name": "Spring Point",
+            "areas": [
+              "Spring Point",
+              "Snug Corner"
+            ]
+          },
+          {
+            "name": "Snug Corner",
+            "areas": [
+              "Snug Corner",
+              "Spring Point"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary monarchy and Commonwealth realm. The King is head of state, represented by a governor-general, and the prime minister leads the cabinet.",
+  "executive": "Verified 2 December 2026: King Charles III, Governor-General Cynthia A. Pratt, Prime Minister Philip Davis. The cabinet table is dated 18 May 2026 on bahamas.gov.bs, with Michael Halkitis at finance and Michael Darville at health and wellness.",
+  "repoDescription": "Bahamas portal for Philip Davis's cabinet in Nassau: National Insurance, the Grand Bahama ministry, and Family Island desks. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_the_Bahamas",
+    "https://www.bahamas.gov.bs/cabinet-ministers"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-wellness",
+      "name": "Ministry of Health and Wellness",
+      "description": "Michael Darville has held health and wellness since 2021. Public clinics and the Princess Margaret Hospital route are this ministry.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Public clinic card",
+          "description": "Public clinic card is filed with Ministry of Health and Wellness. Michael Darville has held health and wellness since 2021. Public clinics and the Princess Margaret Hospital route are this ministry."
+        },
+        {
+          "name": "Princess Margaret Hospital referral",
+          "description": "Princess Margaret Hospital referral is filed with Ministry of Health and Wellness. Michael Darville has held health and wellness since 2021. Public clinics and the Princess Margaret Hospital route are this ministry."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "Vaccination record is filed with Ministry of Health and Wellness. Michael Darville has held health and wellness since 2021. Public clinics and the Princess Margaret Hospital route are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Public clinic card file, so Ministry of Health and Wellness sends the applicant back.",
+        "Princess Margaret Hospital referral slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination record was issued without the stamp Ministry of Health and Wellness requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Health and Wellness will not open a Public clinic card file from a phone photo alone.",
+        "Keep the stamped receipt for Princess Margaret Hospital referral with the Bahamas passport or NIB card until Ministry of Health and Wellness marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public clinic card",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Public clinic card",
+              "body": "Michael Darville has held health and wellness since 2021. Public clinics and the Princess Margaret Hospital route are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Public clinic card form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Public clinic card receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education-science-and-technology",
+      "name": "Ministry of Education, Science and Technology",
+      "description": "Chester Cooper is deputy prime minister and minister of education, science, and technology. Government schools are this desk.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Government school enrolment",
+          "description": "Government school enrolment is filed with Ministry of Education, Science and Technology. Chester Cooper is deputy prime minister and minister of education, science, and technology. Government schools are this desk."
+        },
+        {
+          "name": "Exam certificate",
+          "description": "Exam certificate is filed with Ministry of Education, Science and Technology. Chester Cooper is deputy prime minister and minister of education, science, and technology. Government schools are this desk."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education, Science and Technology. Chester Cooper is deputy prime minister and minister of education, science, and technology. Government schools are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Government school enrolment file, so Ministry of Education, Science and Technology sends the applicant back.",
+        "Exam certificate slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education, Science and Technology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Education, Science and Technology will not open a Government school enrolment file from a phone photo alone.",
+        "Keep the stamped receipt for Exam certificate with the Bahamas passport or NIB card until Ministry of Education, Science and Technology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Government school enrolment",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Government school enrolment",
+              "body": "Chester Cooper is deputy prime minister and minister of education, science, and technology. Government schools are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Government school enrolment form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Government school enrolment receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Michael Halkitis took finance on 17 May 2026. Customs and inland revenue are the counters.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Michael Halkitis took finance on 17 May 2026. Customs and inland revenue are the counters."
+        },
+        {
+          "name": "Business licence tax",
+          "description": "Business licence tax is filed with Ministry of Finance. Michael Halkitis took finance on 17 May 2026. Customs and inland revenue are the counters."
+        },
+        {
+          "name": "Tax clearance",
+          "description": "Tax clearance is filed with Ministry of Finance. Michael Halkitis took finance on 17 May 2026. Customs and inland revenue are the counters."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Customs declaration file, so Ministry of Finance sends the applicant back.",
+        "Business licence tax slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tax clearance was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Finance will not open a Customs declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Business licence tax with the Bahamas passport or NIB card until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Customs declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Customs declaration",
+              "body": "Michael Halkitis took finance on 17 May 2026. Customs and inland revenue are the counters. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Customs declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Customs declaration receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "attorney-general-and-ministry-of-legal-affairs",
+      "name": "Attorney General and Ministry of Legal Affairs",
+      "description": "Wayne Munroe, a senator, is attorney general and minister of legal affairs as of 17 May 2026.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Police certificate",
+          "description": "Police certificate is filed with Attorney General and Ministry of Legal Affairs. Wayne Munroe, a senator, is attorney general and minister of legal affairs as of 17 May 2026."
+        },
+        {
+          "name": "Legal opinion request",
+          "description": "Legal opinion request is filed with Attorney General and Ministry of Legal Affairs. Wayne Munroe, a senator, is attorney general and minister of legal affairs as of 17 May 2026."
+        },
+        {
+          "name": "Gazette notice",
+          "description": "Gazette notice is filed with Attorney General and Ministry of Legal Affairs. Wayne Munroe, a senator, is attorney general and minister of legal affairs as of 17 May 2026."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Police certificate file, so Attorney General and Ministry of Legal Affairs sends the applicant back.",
+        "Legal opinion request slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Gazette notice was issued without the stamp Attorney General and Ministry of Legal Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Attorney General and Ministry of Legal Affairs will not open a Police certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Legal opinion request with the Bahamas passport or NIB card until Attorney General and Ministry of Legal Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Police certificate",
+              "body": "Wayne Munroe, a senator, is attorney general and minister of legal affairs as of 17 May 2026. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Police certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Police certificate receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Fred Mitchell holds foreign affairs. Passports and immigration papers that are not the state minister's courtesy title start here.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs. Fred Mitchell holds foreign affairs. Passports and immigration papers that are not the state minister's courtesy title start here."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Fred Mitchell holds foreign affairs. Passports and immigration papers that are not the state minister's courtesy title start here."
+        },
+        {
+          "name": "Immigration file query",
+          "description": "Immigration file query is filed with Ministry of Foreign Affairs. Fred Mitchell holds foreign affairs. Passports and immigration papers that are not the state minister's courtesy title start here."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Passport application file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Consular registration slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Immigration file query was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Foreign Affairs will not open a Passport application file from a phone photo alone.",
+        "Keep the stamped receipt for Consular registration with the Bahamas passport or NIB card until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport application",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Passport application",
+              "body": "Fred Mitchell holds foreign affairs. Passports and immigration papers that are not the state minister's courtesy title start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Passport application form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Passport application receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "description": "Glenys Hanna Martin holds tourism as of 17 May 2026. Hotel licensing is this ministry, separate from transport.",
+      "icon": "Plane",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Hotel licence",
+          "description": "Hotel licence is filed with Ministry of Tourism. Glenys Hanna Martin holds tourism as of 17 May 2026. Hotel licensing is this ministry, separate from transport."
+        },
+        {
+          "name": "Tourism statistics return",
+          "description": "Tourism statistics return is filed with Ministry of Tourism. Glenys Hanna Martin holds tourism as of 17 May 2026. Hotel licensing is this ministry, separate from transport."
+        },
+        {
+          "name": "Vendor permit",
+          "description": "Vendor permit is filed with Ministry of Tourism. Glenys Hanna Martin holds tourism as of 17 May 2026. Hotel licensing is this ministry, separate from transport."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Hotel licence file, so Ministry of Tourism sends the applicant back.",
+        "Tourism statistics return slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vendor permit was issued without the stamp Ministry of Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Tourism will not open a Hotel licence file from a phone photo alone.",
+        "Keep the stamped receipt for Tourism statistics return with the Bahamas passport or NIB card until Ministry of Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hotel licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Hotel licence",
+              "body": "Glenys Hanna Martin holds tourism as of 17 May 2026. Hotel licensing is this ministry, separate from transport. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Hotel licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Hotel licence receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-works-and-family-island-affairs",
+      "name": "Ministry of Works and Family Island Affairs",
+      "description": "Clay Sweeting holds works and Family Island affairs. Roads and public buildings off New Providence are this desk.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Family Island road report",
+          "description": "Family Island road report is filed with Ministry of Works and Family Island Affairs. Clay Sweeting holds works and Family Island affairs. Roads and public buildings off New Providence are this desk."
+        },
+        {
+          "name": "Building permit",
+          "description": "Building permit is filed with Ministry of Works and Family Island Affairs. Clay Sweeting holds works and Family Island affairs. Roads and public buildings off New Providence are this desk."
+        },
+        {
+          "name": "Public works tender",
+          "description": "Public works tender is filed with Ministry of Works and Family Island Affairs. Clay Sweeting holds works and Family Island affairs. Roads and public buildings off New Providence are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Family Island road report file, so Ministry of Works and Family Island Affairs sends the applicant back.",
+        "Building permit slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public works tender was issued without the stamp Ministry of Works and Family Island Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Works and Family Island Affairs will not open a Family Island road report file from a phone photo alone.",
+        "Keep the stamped receipt for Building permit with the Bahamas passport or NIB card until Ministry of Works and Family Island Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Family Island road report",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Family Island road report",
+              "body": "Clay Sweeting holds works and Family Island affairs. Roads and public buildings off New Providence are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Family Island road report form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Family Island road report receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-and-land-reform",
+      "name": "Ministry of Housing and Land Reform",
+      "description": "Keith Bell holds housing and land reform. Crown land and housing applications are filed here.",
+      "icon": "Home",
+      "accent": "#9F1239",
+      "services": [
+        {
+          "name": "Crown land query",
+          "description": "Crown land query is filed with Ministry of Housing and Land Reform. Keith Bell holds housing and land reform. Crown land and housing applications are filed here."
+        },
+        {
+          "name": "Housing application",
+          "description": "Housing application is filed with Ministry of Housing and Land Reform. Keith Bell holds housing and land reform. Crown land and housing applications are filed here."
+        },
+        {
+          "name": "Survey request",
+          "description": "Survey request is filed with Ministry of Housing and Land Reform. Keith Bell holds housing and land reform. Crown land and housing applications are filed here."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Crown land query file, so Ministry of Housing and Land Reform sends the applicant back.",
+        "Housing application slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Survey request was issued without the stamp Ministry of Housing and Land Reform requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Housing and Land Reform will not open a Crown land query file from a phone photo alone.",
+        "Keep the stamped receipt for Housing application with the Bahamas passport or NIB card until Ministry of Housing and Land Reform marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Crown land query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Crown land query",
+              "body": "Keith Bell holds housing and land reform. Crown land and housing applications are filed here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Crown land query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Crown land query receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-utility-and-aviation",
+      "name": "Ministry of Energy, Utility and Aviation",
+      "description": "JoBeth Coleby-Davis holds energy, utilities, and aviation. Electricity and water accounts sit with this portfolio.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Electricity account",
+          "description": "Electricity account is filed with Ministry of Energy, Utility and Aviation. JoBeth Coleby-Davis holds energy, utilities, and aviation. Electricity and water accounts sit with this portfolio."
+        },
+        {
+          "name": "Water connection",
+          "description": "Water connection is filed with Ministry of Energy, Utility and Aviation. JoBeth Coleby-Davis holds energy, utilities, and aviation. Electricity and water accounts sit with this portfolio."
+        },
+        {
+          "name": "Airport pass query",
+          "description": "Airport pass query is filed with Ministry of Energy, Utility and Aviation. JoBeth Coleby-Davis holds energy, utilities, and aviation. Electricity and water accounts sit with this portfolio."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Electricity account file, so Ministry of Energy, Utility and Aviation sends the applicant back.",
+        "Water connection slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Airport pass query was issued without the stamp Ministry of Energy, Utility and Aviation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Energy, Utility and Aviation will not open a Electricity account file from a phone photo alone.",
+        "Keep the stamped receipt for Water connection with the Bahamas passport or NIB card until Ministry of Energy, Utility and Aviation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account",
+              "body": "JoBeth Coleby-Davis holds energy, utilities, and aviation. Electricity and water accounts sit with this portfolio. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Electricity account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-for-grand-bahama",
+      "name": "Ministry for Grand Bahama",
+      "description": "Ginger Moxey is minister for Grand Bahama, a portfolio that exists because Freeport is not administered as an afterthought of Nassau.",
+      "icon": "Landmark",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Grand Bahama resident certificate",
+          "description": "Grand Bahama resident certificate is filed with Ministry for Grand Bahama. Ginger Moxey is minister for Grand Bahama, a portfolio that exists because Freeport is not administered as an afterthought of Nassau."
+        },
+        {
+          "name": "Freeport licence query",
+          "description": "Freeport licence query is filed with Ministry for Grand Bahama. Ginger Moxey is minister for Grand Bahama, a portfolio that exists because Freeport is not administered as an afterthought of Nassau."
+        },
+        {
+          "name": "Hawksbill Creek query",
+          "description": "Hawksbill Creek query is filed with Ministry for Grand Bahama. Ginger Moxey is minister for Grand Bahama, a portfolio that exists because Freeport is not administered as an afterthought of Nassau."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Grand Bahama resident certificate file, so Ministry for Grand Bahama sends the applicant back.",
+        "Freeport licence query slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Hawksbill Creek query was issued without the stamp Ministry for Grand Bahama requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry for Grand Bahama will not open a Grand Bahama resident certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Freeport licence query with the Bahamas passport or NIB card until Ministry for Grand Bahama marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Grand Bahama resident certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Grand Bahama resident certificate",
+              "body": "Ginger Moxey is minister for Grand Bahama, a portfolio that exists because Freeport is not administered as an afterthought of Nassau. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Grand Bahama resident certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Grand Bahama resident certificate receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-sports-and-culture",
+      "name": "Ministry of Youth, Sports and Culture",
+      "description": "Mario Bowleg holds youth, sports, and culture. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is filed with Ministry of Youth, Sports and Culture. Mario Bowleg holds youth, sports, and culture. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Youth, Sports and Culture. Mario Bowleg holds youth, sports, and culture. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Cultural event permit",
+          "description": "Cultural event permit is filed with Ministry of Youth, Sports and Culture. Mario Bowleg holds youth, sports, and culture. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Youth programme file, so Ministry of Youth, Sports and Culture sends the applicant back.",
+        "Federation recognition slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Cultural event permit was issued without the stamp Ministry of Youth, Sports and Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Youth, Sports and Culture will not open a Youth programme file from a phone photo alone.",
+        "Keep the stamped receipt for Federation recognition with the Bahamas passport or NIB card until Ministry of Youth, Sports and Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Youth programme",
+              "body": "Mario Bowleg holds youth, sports, and culture. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Youth programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Youth programme receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-marine-resources",
+      "name": "Ministry of Agriculture and Marine Resources",
+      "description": "Jomo Campbell holds agriculture and marine resources. Fishing licences and farm papers are this desk.",
+      "icon": "Fish",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Ministry of Agriculture and Marine Resources. Jomo Campbell holds agriculture and marine resources. Fishing licences and farm papers are this desk."
+        },
+        {
+          "name": "Farm registration",
+          "description": "Farm registration is filed with Ministry of Agriculture and Marine Resources. Jomo Campbell holds agriculture and marine resources. Fishing licences and farm papers are this desk."
+        },
+        {
+          "name": "Marine permit",
+          "description": "Marine permit is filed with Ministry of Agriculture and Marine Resources. Jomo Campbell holds agriculture and marine resources. Fishing licences and farm papers are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Fishing licence file, so Ministry of Agriculture and Marine Resources sends the applicant back.",
+        "Farm registration slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Marine permit was issued without the stamp Ministry of Agriculture and Marine Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Agriculture and Marine Resources will not open a Fishing licence file from a phone photo alone.",
+        "Keep the stamped receipt for Farm registration with the Bahamas passport or NIB card until Ministry of Agriculture and Marine Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fishing licence",
+              "body": "Jomo Campbell holds agriculture and marine resources. Fishing licences and farm papers are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Fishing licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fishing licence receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-public-service-and-national-insurance",
+      "name": "Ministry of Labour, Public Service and National Insurance",
+      "description": "Pia Glover-Rolle holds labour, the public service, and National Insurance. The NIB card is the social-security document.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "NIB registration",
+          "description": "NIB registration is filed with Ministry of Labour, Public Service and National Insurance. Pia Glover-Rolle holds labour, the public service, and National Insurance. The NIB card is the social-security document."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour, Public Service and National Insurance. Pia Glover-Rolle holds labour, the public service, and National Insurance. The NIB card is the social-security document."
+        },
+        {
+          "name": "Public service record",
+          "description": "Public service record is filed with Ministry of Labour, Public Service and National Insurance. Pia Glover-Rolle holds labour, the public service, and National Insurance. The NIB card is the social-security document."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the NIB registration file, so Ministry of Labour, Public Service and National Insurance sends the applicant back.",
+        "Labour complaint slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public service record was issued without the stamp Ministry of Labour, Public Service and National Insurance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Labour, Public Service and National Insurance will not open a NIB registration file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the Bahamas passport or NIB card until Ministry of Labour, Public Service and National Insurance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NIB registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for NIB registration",
+              "body": "Pia Glover-Rolle holds labour, the public service, and National Insurance. The NIB card is the social-security document. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the NIB registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the NIB registration receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-natural-resources",
+      "name": "Ministry of Environment and Natural Resources",
+      "description": "Zane Lightbourne took environment and natural resources on 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Trees",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is filed with Ministry of Environment and Natural Resources. Zane Lightbourne took environment and natural resources on 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "National park pass",
+          "description": "National park pass is filed with Ministry of Environment and Natural Resources. Zane Lightbourne took environment and natural resources on 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Protected species note",
+          "description": "Protected species note is filed with Ministry of Environment and Natural Resources. Zane Lightbourne took environment and natural resources on 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Environmental permit file, so Ministry of Environment and Natural Resources sends the applicant back.",
+        "National park pass slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Protected species note was issued without the stamp Ministry of Environment and Natural Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Environment and Natural Resources will not open a Environmental permit file from a phone photo alone.",
+        "Keep the stamped receipt for National park pass with the Bahamas passport or NIB card until Ministry of Environment and Natural Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Environmental permit",
+              "body": "Zane Lightbourne took environment and natural resources on 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Environmental permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Environmental permit receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-security",
+      "name": "Ministry of National Security",
+      "description": "Myles LaRoda took national security on 17 May 2026. Defence-force and police certificates that are security matters start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Police record",
+          "description": "Police record is filed with Ministry of National Security. Myles LaRoda took national security on 17 May 2026. Defence-force and police certificates that are security matters start here."
+        },
+        {
+          "name": "Defence Force clearance",
+          "description": "Defence Force clearance is filed with Ministry of National Security. Myles LaRoda took national security on 17 May 2026. Defence-force and police certificates that are security matters start here."
+        },
+        {
+          "name": "Security incident report",
+          "description": "Security incident report is filed with Ministry of National Security. Myles LaRoda took national security on 17 May 2026. Defence-force and police certificates that are security matters start here."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Police record file, so Ministry of National Security sends the applicant back.",
+        "Defence Force clearance slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Security incident report was issued without the stamp Ministry of National Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of National Security will not open a Police record file from a phone photo alone.",
+        "Keep the stamped receipt for Defence Force clearance with the Bahamas passport or NIB card until Ministry of National Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police record",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Police record",
+              "body": "Myles LaRoda took national security on 17 May 2026. Defence-force and police certificates that are security matters start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Police record form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Police record receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "Leon Lundy took transport on 17 May 2026. Vehicle and mailboat papers are this ministry.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Vehicle registration",
+          "description": "Vehicle registration is filed with Ministry of Transport. Leon Lundy took transport on 17 May 2026. Vehicle and mailboat papers are this ministry."
+        },
+        {
+          "name": "Mailboat permit",
+          "description": "Mailboat permit is filed with Ministry of Transport. Leon Lundy took transport on 17 May 2026. Vehicle and mailboat papers are this ministry."
+        },
+        {
+          "name": "Driving licence",
+          "description": "Driving licence is filed with Ministry of Transport. Leon Lundy took transport on 17 May 2026. Vehicle and mailboat papers are this ministry."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Vehicle registration file, so Ministry of Transport sends the applicant back.",
+        "Mailboat permit slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Driving licence was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Transport will not open a Vehicle registration file from a phone photo alone.",
+        "Keep the stamped receipt for Mailboat permit with the Bahamas passport or NIB card until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vehicle registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Vehicle registration",
+              "body": "Leon Lundy took transport on 17 May 2026. Vehicle and mailboat papers are this ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Vehicle registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Vehicle registration receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-urban-renewal-and-community-relations",
+      "name": "Ministry of Urban Renewal and Community Relations",
+      "description": "Lisa Rahming holds urban renewal and community relations as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Home",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Community project file",
+          "description": "Community project file is filed with Ministry of Urban Renewal and Community Relations. Lisa Rahming holds urban renewal and community relations as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Urban renewal application",
+          "description": "Urban renewal application is filed with Ministry of Urban Renewal and Community Relations. Lisa Rahming holds urban renewal and community relations as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Neighbourhood complaint",
+          "description": "Neighbourhood complaint is filed with Ministry of Urban Renewal and Community Relations. Lisa Rahming holds urban renewal and community relations as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Community project file file, so Ministry of Urban Renewal and Community Relations sends the applicant back.",
+        "Urban renewal application slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Neighbourhood complaint was issued without the stamp Ministry of Urban Renewal and Community Relations requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Urban Renewal and Community Relations will not open a Community project file file from a phone photo alone.",
+        "Keep the stamped receipt for Urban renewal application with the Bahamas passport or NIB card until Ministry of Urban Renewal and Community Relations marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Community project file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Community project file",
+              "body": "Lisa Rahming holds urban renewal and community relations as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Community project file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Community project file receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture-arts-and-heritage",
+      "name": "Ministry of Culture, Arts and Heritage",
+      "description": "Leslia Miller-Brice holds culture, arts, and heritage as of 17 May 2026, separate from youth and sports.",
+      "icon": "Landmark",
+      "accent": "#7C2D12",
+      "services": [
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture, Arts and Heritage. Leslia Miller-Brice holds culture, arts, and heritage as of 17 May 2026, separate from youth and sports."
+        },
+        {
+          "name": "Arts grant",
+          "description": "Arts grant is filed with Ministry of Culture, Arts and Heritage. Leslia Miller-Brice holds culture, arts, and heritage as of 17 May 2026, separate from youth and sports."
+        },
+        {
+          "name": "Festival licence",
+          "description": "Festival licence is filed with Ministry of Culture, Arts and Heritage. Leslia Miller-Brice holds culture, arts, and heritage as of 17 May 2026, separate from youth and sports."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Heritage permit file, so Ministry of Culture, Arts and Heritage sends the applicant back.",
+        "Arts grant slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Festival licence was issued without the stamp Ministry of Culture, Arts and Heritage requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Culture, Arts and Heritage will not open a Heritage permit file from a phone photo alone.",
+        "Keep the stamped receipt for Arts grant with the Bahamas passport or NIB card until Ministry of Culture, Arts and Heritage marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Heritage permit",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Heritage permit",
+              "body": "Leslia Miller-Brice holds culture, arts, and heritage as of 17 May 2026, separate from youth and sports. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Heritage permit form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Heritage permit receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economic-affairs",
+      "name": "Ministry of Economic Affairs",
+      "description": "Senator Jerome Fitzgerald holds economic affairs as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Briefcase",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Investment proposal",
+          "description": "Investment proposal is filed with Ministry of Economic Affairs. Senator Jerome Fitzgerald holds economic affairs as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Business facilitation query",
+          "description": "Business facilitation query is filed with Ministry of Economic Affairs. Senator Jerome Fitzgerald holds economic affairs as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Economic zone note",
+          "description": "Economic zone note is filed with Ministry of Economic Affairs. Senator Jerome Fitzgerald holds economic affairs as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Investment proposal file, so Ministry of Economic Affairs sends the applicant back.",
+        "Business facilitation query slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Economic zone note was issued without the stamp Ministry of Economic Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Economic Affairs will not open a Investment proposal file from a phone photo alone.",
+        "Keep the stamped receipt for Business facilitation query with the Bahamas passport or NIB card until Ministry of Economic Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Investment proposal",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Investment proposal",
+              "body": "Senator Jerome Fitzgerald holds economic affairs as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Investment proposal form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Investment proposal receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-services",
+      "name": "Ministry of Social Services",
+      "description": "Senator Barbara Cartwright holds social services as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Users",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Social assistance file",
+          "description": "Social assistance file is filed with Ministry of Social Services. Senator Barbara Cartwright holds social services as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Child protection referral",
+          "description": "Child protection referral is filed with Ministry of Social Services. Senator Barbara Cartwright holds social services as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Disability support",
+          "description": "Disability support is filed with Ministry of Social Services. Senator Barbara Cartwright holds social services as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Social assistance file file, so Ministry of Social Services sends the applicant back.",
+        "Child protection referral slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Disability support was issued without the stamp Ministry of Social Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Social Services will not open a Social assistance file file from a phone photo alone.",
+        "Keep the stamped receipt for Child protection referral with the Bahamas passport or NIB card until Ministry of Social Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social assistance file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Social assistance file",
+              "body": "Senator Barbara Cartwright holds social services as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Social assistance file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Social assistance file receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-innovation-and-national-development",
+      "name": "Ministry of Innovation and National Development",
+      "description": "Sebastian Bastian holds innovation and national development as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Digital service account",
+          "description": "Digital service account is filed with Ministry of Innovation and National Development. Sebastian Bastian holds innovation and national development as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "Innovation grant",
+          "description": "Innovation grant is filed with Ministry of Innovation and National Development. Sebastian Bastian holds innovation and national development as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        },
+        {
+          "name": "National development project query",
+          "description": "National development project query is filed with Ministry of Innovation and National Development. Sebastian Bastian holds innovation and national development as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card."
+        }
+      ],
+      "commonIssues": [
+        "The Bahamas passport or NIB card spelling does not match the Digital service account file, so Ministry of Innovation and National Development sends the applicant back.",
+        "Innovation grant slots in Nassau fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for National development project query was issued without the stamp Ministry of Innovation and National Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original Bahamas passport or NIB card. Ministry of Innovation and National Development will not open a Digital service account file from a phone photo alone.",
+        "Keep the stamped receipt for Innovation grant with the Bahamas passport or NIB card until Ministry of Innovation and National Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Digital service account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Digital service account",
+              "body": "Sebastian Bastian holds innovation and national development as of 17 May 2026. Residents open the file in Nassau and must show the Bahamas passport or NIB card. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the Bahamas passport or NIB card to the form",
+              "body": "The name and number on the Bahamas passport or NIB card must match the Digital service account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Digital service account receipt before you leave Nassau. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
